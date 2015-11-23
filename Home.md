@@ -1,6 +1,6 @@
 # Limbara
 
-**Limbara lets you remote control google chrome to automate interaction with websites.**
+**Limbara helps you automate website interaction using a simple, yet powerful, C# scripting IDE.**
 
 ### Requirements
 * google chrome browser: [https://www.google.com/chrome/browser/](https://www.google.com/chrome/browser/)
