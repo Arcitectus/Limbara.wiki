@@ -4,7 +4,7 @@
 
 ### Requirements
 * google chrome browser: [https://www.google.com/chrome/browser/](https://www.google.com/chrome/browser/)
-* Microsoft .NET Framework 4.5 which can be dowloaded from [http://www.microsoft.com/en-us/download/details.aspx?id=30653](http://www.microsoft.com/en-us/download/details.aspx?id=30653).
+* Microsoft .NET Framework 4.5 which can be downloaded from [http://www.microsoft.com/en-us/download/details.aspx?id=30653](http://www.microsoft.com/en-us/download/details.aspx?id=30653).
 
 ### Download
 Download the latest release from [https://github.com/Arcitectus/Limbara/releases](https://github.com/Arcitectus/Limbara/releases).
