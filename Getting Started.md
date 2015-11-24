@@ -13,10 +13,21 @@ The application connects to the browser via TCP which means that a free TCP addr
 The current configuration can be saved by clicking the button "write to file" in the tab "Config". It will then be  loaded again when the application starts.
 
 ## writing scripts
-
+Scripts are written and executed using the integrated IDE.
+The IDE supports you by showing commands available in the current context and checking the script for errors as you type.
+ 
 ![script editor](image/editor.completion.png)
 
 ![script log](image/script.run.succeed.crop.png)
+
+The [API page](https://github.com/Arcitectus/Limbara/wiki/API) lists the functions available for scripting.
+
+Below you see a sample script which shows how to:
+
+* navigate to a URL
+* find elements on the page using [XPath](https://en.wikipedia.org/wiki/XPath)
+* filling a form by setting an attribute on an input element.
+* submiting a form by clicking on an element.
 
 ```c#
 var Process = Limbara.App.ReuseOrCreateProcess()?.Result;
